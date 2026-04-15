@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<movies>
+
+<movie>
+<no>1</no>
+<title>RRR</title>
+<actor>Ram Charan</actor>
+<year>2022</year>
+</movie>
+
+<movie>
+<no>2</no>
+<title>KGF</title>
+<actor>Yash</actor>
+<year>2018</year>
+</movie>
+
+<movie>
+<no>3</no>
+<title>Dangal</title>
+<actor>Aamir Khan</actor>
+<year>2016</year>
+</movie>
+
+<movie>
+<no>4</no>
+<title>Pathaan</title>
+<actor>Shah Rukh Khan</actor>
+<year>2023</year>
+</movie>
+
+<movie>
+<no>5</no>
+<title>Pushpa</title>
+<actor>Allu Arjun</actor>
+<year>2021</year>
+</movie>
+
+</movies>
